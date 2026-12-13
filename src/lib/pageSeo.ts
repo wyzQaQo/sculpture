@@ -58,9 +58,9 @@ const SEO: Record<Slug, PageSeo> = {
       'stainless steel sculpture materials, 304 vs 316L, 2205 duplex steel, mirror polish stainless steel, brushed satin finish, salt spray test, C5-M marine environment, steel grade sculpture',
   },
   'case-studies': {
-    title: 'Public Art Sculpture Projects | Landmark Installations Worldwide',
+    title: 'Public Art Sculpture Projects | Stainless Steel Landmark Installations',
     description:
-      'Public art sculpture projects: 12 m Dubai mall sculpture, 8-piece Riyadh metro series, Singapore waterfront and Canary Wharf plaza. Scale, material, wind load, schedule and country for each.',
+      'Public art sculpture projects as representative profiles: a 12 m mall entrance piece, an 8-piece transit hub series, a coastal hotel waterfront and an urban financial-district plaza. Scale, material, wind load, schedule and site type for each.',
     keywords:
       'public art sculpture, public art project, landmark sculpture, city sculpture, municipal art procurement, large scale sculpture installation, public art series',
   },
@@ -227,10 +227,10 @@ export function getJsonLd(slug: Slug, locale: string): Record<string, unknown>[]
           '@type': 'ItemList',
           name: 'Public Art Sculpture Projects',
           itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Dubai Luxury Mall — Grand Entrance Sculpture', url: absUrl(locale, '/case-studies/dubai-mall-installation') },
-            { '@type': 'ListItem', position: 2, name: 'Riyadh Metro — Public Art Series', url: absUrl(locale, '/case-studies/saudi-landmark-project') },
-            { '@type': 'ListItem', position: 3, name: 'Marina Bay Hotel — Waterfront Sculpture', url: absUrl(locale, '/case-studies/singapore-hotel-entrance') },
-            { '@type': 'ListItem', position: 4, name: 'Canary Wharf — Corporate Plaza Installation', url: absUrl(locale, '/case-studies/london-corporate-plaza') },
+            { '@type': 'ListItem', position: 1, name: 'Mall Entrance Sculpture — 12 m Mirror-Polished Stainless Steel Abstract Form', url: absUrl(locale, '/case-studies/dubai-mall-installation') },
+            { '@type': 'ListItem', position: 2, name: 'Transit Hub Public Art Series — 8 Connected Stainless Steel Sculptures', url: absUrl(locale, '/case-studies/saudi-landmark-project') },
+            { '@type': 'ListItem', position: 3, name: 'Waterfront Hotel Entrance Sculpture — Fluid Organic Stainless Steel Form', url: absUrl(locale, '/case-studies/singapore-hotel-entrance') },
+            { '@type': 'ListItem', position: 4, name: 'Financial District Plaza Installation — Geometric Stainless Steel Sculpture', url: absUrl(locale, '/case-studies/london-corporate-plaza') },
           ],
         },
       ];

@@ -104,10 +104,10 @@ export default function SeoContent({ page }: SeoContentProps) {
           ))}
         </div>
 
-        <h3 className="text-2xl font-bold text-white mb-4 mt-12">Recent Landmark Deliveries</h3>
+        <h3 className="text-2xl font-bold text-white mb-4 mt-12">Representative Project Profiles</h3>
         <Table
-          head={['Project', 'Scale', 'Material', 'Location']}
-          rows={caseStudies.map((c) => [c.title, c.description, 'Stainless steel', `${c.location} (${c.year})`])}
+          head={['Project', 'Scale', 'Material', 'Site Type']}
+          rows={caseStudies.map((c) => [c.title, c.description, 'Stainless steel', c.location])}
         />
 
         <h3 className="text-2xl font-bold text-white mb-4 mt-12">Export, Packaging &amp; Installation</h3>
@@ -263,7 +263,7 @@ export default function SeoContent({ page }: SeoContentProps) {
           deliver.
         </p>
         <Table
-          head={['Project', 'Scale', 'Wind / Environment', 'Schedule', 'Country']}
+          head={['Project', 'Scale', 'Wind / Environment', 'Schedule', 'Site Type']}
           rows={caseStudies.map((c) => [
             c.title,
             c.description,
@@ -303,9 +303,9 @@ export default function SeoContent({ page }: SeoContentProps) {
         <Table
           head={['Design Parameter', 'Value', 'Basis']}
           rows={[
-            ['Design wind speed', 'Up to 160 km/h', 'Riyadh metro public art series specification'],
-            ['Structural height', 'Up to 12 m', 'Dubai mall entrance sculpture'],
-            ['Coastal grade', 'AISI 316L, passivated', 'Marina Bay waterfront, salt-laden air'],
+            ['Design wind speed', 'Up to 160 km/h', 'Transit hub public art series specification'],
+            ['Structural height', 'Up to 12 m', 'Mall entrance sculpture specification'],
+            ['Coastal grade', 'AISI 316L, passivated', 'Coastal waterfront, salt-laden air'],
             ['Foundation', 'Local building code + seismic', 'Site-specific structural calculation'],
           ]}
         />
