@@ -17,6 +17,8 @@ interface ScrollRevealProps {
   textClassName?: string;
   rotationEnd?: string;
   wordAnimationEnd?: string;
+  /** Semantic heading level. SEO fix: page heroes render as <h1>. */
+  as?: 'h1' | 'h2' | 'h3' | 'p';
 }
 
 export default function ScrollReveal({
@@ -29,9 +31,10 @@ export default function ScrollReveal({
   containerClassName = '',
   textClassName = '',
   rotationEnd = 'bottom bottom',
-  wordAnimationEnd = 'bottom bottom'
+  wordAnimationEnd = 'bottom bottom',
+  as = 'h2'
 }: ScrollRevealProps) {
-  const containerRef = useRef<HTMLHeadingElement>(null);
+  const containerRef = useRef<HTMLElement>(null);
 
   const splitText = useMemo(() => {
     const text = typeof children === 'string' ? children : '';
@@ -67,9 +70,11 @@ export default function ScrollReveal({
     return () => { ScrollTrigger.getAll().forEach(t => t.kill()); };
   }, [scrollContainerRef, enableBlur, baseRotation, baseOpacity, rotationEnd, wordAnimationEnd, blurStrength]);
 
+  const Tag = as as 'h2';
+
   return (
-    <h2 ref={containerRef} className={`${containerClassName}`}>
+    <Tag ref={containerRef as never} className={`${containerClassName}`}>
       <p className={`${textClassName}`}>{splitText}</p>
-    </h2>
+    </Tag>
   );
 }

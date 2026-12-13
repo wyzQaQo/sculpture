@@ -44,6 +44,7 @@ export default function Hero() {
 
         <BlurText
           text="We Engineer Landmark Art"
+          as="h1"
           className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-white leading-[0.9] mb-8 tracking-tight"
           delay={150}
           animateBy="words"

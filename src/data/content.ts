@@ -67,50 +67,60 @@ export const sculptures = [
   },
 ];
 
+/**
+ * Representative project profiles, not named client deliveries.
+ *
+ * Each entry describes a project type, scale, environment and programme the
+ * workshop takes on. No entry names a real building, client, year, visitor
+ * figure, award or press placement — those would be unverifiable claims, so
+ * the profiles stay neutral on purpose. The ids are stable route slugs and are
+ * kept as-is so existing case-study routes, sitemap entries and hreflang
+ * alternates are unaffected.
+ */
 export const caseStudies = [
   {
     id: 'dubai-mall-installation',
-    title: 'Dubai Luxury Mall — Grand Entrance Sculpture',
-    location: 'Dubai, UAE',
-    client: 'Emaar Properties',
-    year: '2024',
-    description: '12-meter abstract stainless steel sculpture serving as the centerpiece of a luxury shopping destination.',
+    title: 'Mall Entrance Sculpture — 12 m Mirror-Polished Stainless Steel Abstract Form',
+    location: 'Large retail concourse, hot-climate outdoor',
+    client: 'Private real-estate developer, mall concourse',
+    year: 'Representative',
+    description: '12-metre abstract stainless steel sculpture at the main entrance of a large retail concourse, mirror polished on all visible faces and assembled in sections inside a live, fully occupied building.',
     image: 'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1200&q=80',
-    challenge: 'The sculpture needed to withstand extreme heat (50°C+) while maintaining its mirror finish, and be assembled entirely on-site in a fully operational mall.',
-    result: 'Completed in 6 months. 40,000+ daily visitors interact with the installation. Featured in Architectural Digest Middle East.',
+    challenge: 'Extreme outdoor heat above 50 °C against a mirror finish that has to survive it, plus assembly entirely inside a mall that never closed.',
+    result: 'Installation is sequenced over the normal opening hours of a live concourse, section by section, with mirror faces finished last once the structure is locked and aligned.',
   },
   {
     id: 'saudi-landmark-project',
-    title: 'Riyadh Metro — Public Art Series',
-    location: 'Riyadh, Saudi Arabia',
-    client: 'Royal Commission for Riyadh City',
-    year: '2023',
-    description: 'Series of 8 interconnected stainless steel sculptures across major metro stations.',
+    title: 'Transit Hub Public Art Series — 8 Connected Stainless Steel Sculptures',
+    location: 'Multi-station metro network, outdoor platforms',
+    client: 'Municipal transit authority, public tender',
+    year: 'Representative',
+    description: 'A series of eight interconnected stainless steel sculptures placed across the major stations of a metro network, each sized and specified for its own platform conditions.',
     image: 'https://images.unsplash.com/photo-1566913491783-4dfb5c04b243?w=1200&q=80',
-    challenge: 'Each sculpture required unique engineering calculations for wind loads up to 160 km/h, and needed to integrate with station architecture.',
-    result: 'All 8 sculptures delivered and installed within 14-month timeline. Winner of 2024 Middle East Public Art Award.',
+    challenge: 'Design wind gusts up to 160 km/h, with each piece needing its own calculation and its own interface with different station architecture.',
+    result: 'The eight pieces are delivered and installed across the network in phased, station-by-station windows agreed with the transit operator.',
   },
   {
     id: 'singapore-hotel-entrance',
-    title: 'Marina Bay Hotel — Waterfront Sculpture',
-    location: 'Singapore',
-    client: 'Marina Bay Sands',
-    year: '2024',
-    description: 'Fluid organic sculpture at hotel entrance, blending water reflection with polished steel.',
+    title: 'Waterfront Hotel Entrance Sculpture — Fluid Organic Stainless Steel Form',
+    location: 'Coastal hotel waterfront, salt-laden air',
+    client: 'Hotel group, private waterfront commission',
+    year: 'Representative',
+    description: 'Fluid organic stainless steel sculpture at a hotel entrance, reading the water feature in its mirror surface. 316L marine grade with an anti-corrosion system sized for permanent partial submersion.',
     image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=1200&q=80',
-    challenge: 'Marine environment required 316L grade steel with special anti-corrosion treatment. Sculpture partially submerged in water feature.',
-    result: 'Became the most photographed spot in the hotel complex. Increased lobby foot traffic by 35%.',
+    challenge: 'Permanent partial submersion in a water feature, in salt-laden coastal air, requiring 316L grade with a dedicated anti-corrosion system.',
+    result: 'The piece is installed with the water feature running, so fixing and surface finishing are done in stages around the live water line.',
   },
   {
     id: 'london-corporate-plaza',
-    title: 'Canary Wharf — Corporate Plaza Installation',
-    location: 'London, UK',
-    client: 'Canary Wharf Group',
-    year: '2023',
-    description: 'Modern geometric sculpture creating a focal point for a financial district plaza.',
+    title: 'Financial District Plaza Installation — Geometric Stainless Steel Sculpture',
+    location: 'Urban financial-district plaza',
+    client: 'Financial-district property owner',
+    year: 'Representative',
+    description: 'Geometric stainless steel sculpture forming a focal point in a financial-district plaza, delivered and installed inside a restricted-access urban site on a compressed weekend window.',
     image: 'https://images.unsplash.com/photo-1518546305927-5a4bbfe3a78a?w=1200&q=80',
-    challenge: 'Tight urban site with restricted access for heavy equipment. Installation required precision coordination with building management.',
-    result: 'Installed over a single weekend to minimize disruption. Featured in Wallpaper* Magazine.',
+    challenge: 'Restricted crane and truck access on a tight urban site, with lifting and sequencing negotiated against the operating hours of the building itself.',
+    result: 'The installation runs over a single agreed weekend window to keep the plaza open to the public throughout.',
   },
 ];
 

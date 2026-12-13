@@ -23,6 +23,8 @@ interface BlurTextProps {
   easing?: (t: number) => number;
   onAnimationComplete?: () => void;
   stepDuration?: number;
+  /** Semantic element. SEO fix: the hero headline becomes a real <h1>. */
+  as?: 'h1' | 'h2' | 'p';
 }
 
 export default function BlurText({
@@ -37,11 +39,12 @@ export default function BlurText({
   animationTo,
   easing = (t: number) => t,
   onAnimationComplete,
-  stepDuration = 0.35
+  stepDuration = 0.35,
+  as = 'p'
 }: BlurTextProps) {
   const elements = animateBy === 'words' ? text.split(' ') : text.split('');
   const [inView, setInView] = useState(false);
-  const ref = useRef<HTMLParagraphElement>(null);
+  const ref = useRef<HTMLElement>(null);
 
   useEffect(() => {
     if (!ref.current) return;
@@ -76,8 +79,10 @@ export default function BlurText({
   const totalDuration = stepDuration * (stepCount - 1);
   const times = Array.from({ length: stepCount }, (_, i) => stepCount === 1 ? 0 : i / (stepCount - 1));
 
+  const Tag = as as 'p';
+
   return (
-    <p ref={ref} className={`${className} flex flex-wrap`}>
+    <Tag ref={ref as never} className={`${className} flex flex-wrap`}>
       {elements.map((segment, index) => {
         const animateKeyframes = buildKeyframes(fromSnapshot as Record<string, unknown>, toSnapshots as Record<string, unknown>[]);
         const spanTransition = { duration: totalDuration, times, delay: (index * delay) / 1000, ease: easing } as const;
@@ -90,11 +95,11 @@ export default function BlurText({
             transition={spanTransition as never}
             onAnimationComplete={index === elements.length - 1 ? onAnimationComplete : undefined}
           >
-            {segment === ' ' ? '\u00A0' : segment}
-            {animateBy === 'words' && index < elements.length - 1 && '\u00A0'}
+            {segment === ' ' ? ' ' : segment}
+            {animateBy === 'words' && index < elements.length - 1 && ' '}
           </motion.span>
         );
       })}
-    </p>
+    </Tag>
   );
 }

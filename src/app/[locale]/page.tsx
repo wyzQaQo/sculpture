@@ -1,23 +1,27 @@
-'use client';
+import type { Metadata } from 'next';
+import JsonLd from '@/components/seo/JsonLd';
+import SeoContent from '@/components/seo/SeoContent';
+import { getSeo, getJsonLd, PAGE_PATHS } from '@/lib/pageSeo';
+import { buildSeo } from '@/lib/seo';
+import HomePage from './page-body';
 
-import dynamic from 'next/dynamic';
+/**
+ * Home (locale root). Per-page generateMetadata replaces the old site-wide
+ * layout metadata so canonical/hreflang scope to /{locale} instead of every
+ * page collapsing to /{locale}.
+ */
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return buildSeo(locale, PAGE_PATHS[''], getSeo(''));
+}
 
-const Hero = dynamic(() => import('@/components/sections/Hero'));
-const SculptureCategories = dynamic(() => import('@/components/sections/SculptureCategories'));
-const WhyUs = dynamic(() => import('@/components/sections/WhyUs'));
-const CaseStudiesSection = dynamic(() => import('@/components/sections/CaseStudiesSection'));
-const Process = dynamic(() => import('@/components/sections/Process'));
-const CTASection = dynamic(() => import('@/components/sections/CTASection'));
-
-export default function HomePage() {
+export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
   return (
     <>
-      <Hero />
-      <SculptureCategories />
-      <WhyUs />
-      <CaseStudiesSection />
-      <Process />
-      <CTASection />
+      <JsonLd data={getJsonLd('', locale)} />
+      <HomePage />
+      <SeoContent page="home" />
     </>
   );
 }
