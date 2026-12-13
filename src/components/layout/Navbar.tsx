@@ -49,7 +49,8 @@ export default function Navbar() {
         transition={{ duration: 0.6, ease: 'easeOut' }}
       >
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-3 group">
+          <Link href="/" className="flex items-center gap-3 group"><img src="/logo.svg" alt="Site logo" width={28} height={28} style={{width:28,height:28,marginRight:8,borderRadius:6}} data-site-logo />
+            
             <div className="w-10 h-10 rounded-full bg-gradient-to-br from-slate-300 via-slate-400 to-slate-600 flex items-center justify-center text-black font-bold text-lg shadow-lg shadow-slate-500/20 group-hover:shadow-slate-500/40 transition-shadow">
               A
             </div>
