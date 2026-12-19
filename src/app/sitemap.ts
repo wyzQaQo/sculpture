@@ -16,6 +16,7 @@ const topRoutes = [
   '/installation',
   '/about',
   '/contact',
+  '/blog',
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

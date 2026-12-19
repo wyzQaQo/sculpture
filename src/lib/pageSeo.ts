@@ -16,7 +16,8 @@ export type Slug =
   | 'custom-design'
   | 'installation'
   | 'about'
-  | 'contact';
+  | 'contact'
+  | 'blog';
 
 export const PAGE_PATHS: Record<Slug, string> = {
   '': '',
@@ -27,6 +28,7 @@ export const PAGE_PATHS: Record<Slug, string> = {
   installation: '/installation',
   about: '/about',
   contact: '/contact',
+  blog: '/blog',
 };
 
 export interface PageSeo {
@@ -91,6 +93,13 @@ const SEO: Record<Slug, PageSeo> = {
       'Request a stainless steel sculpture quote: send dimensions, grade, environment and timeline. Response within 24 hours by email or phone from our export team.',
     keywords:
       'stainless steel sculpture quote, metal sculpture price, sculpture manufacturer contact, custom sculpture quotation, sculpture consultation, request a quote',
+  },
+  blog: {
+    title: 'Stainless Steel Sculpture Blog | Guides, Materials & Engineering',
+    description:
+      'Guides on stainless steel sculpture: material grades, mirror finishes, wind load engineering, installation, maintenance and custom design decisions for public art projects.',
+    keywords:
+      'stainless steel sculpture blog, sculpture guide, metal sculpture engineering, sculpture material guide, public art installation guide, sculpture maintenance',
   },
 };
 

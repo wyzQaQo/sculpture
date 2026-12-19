@@ -14,6 +14,7 @@
     "installation": "Instalación",
     "about": "Nosotros",
     "contact": "Contacto",
+    "blog": "Blog",
     "get_quote": "Solicitar Cotización"
   },
   "hero": {
@@ -79,6 +80,12 @@
     "message": "Detalles del Proyecto",
     "submit": "Enviar Consulta",
     "success": "¡Gracias! Responderemos en 24 horas."
+  },
+  "blog": {
+    "title": "Guías y Perspectivas de Esculturas",
+    "subtitle": "Conocimiento de ingeniería para proyectos de esculturas de acero inoxidable",
+    "empty": "Aún no hay artículos publicados. Vuelve pronto.",
+    "read_more": "Leer Artículo"
   },
   "footer": {
     "rights": "Todos los derechos reservados.",

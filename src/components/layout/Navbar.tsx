@@ -34,6 +34,7 @@ export default function Navbar() {
     { href: '/custom-design', label: t('custom_design') },
     { href: '/materials', label: t('materials') },
     { href: '/installation', label: t('installation') },
+    { href: '/blog', label: t('blog') },
     { href: '/about', label: t('about') },
     { href: '/contact', label: t('contact') },
   ];
